@@ -1,0 +1,94 @@
+.detalle-page {
+    display: flex;
+    gap: 60px;
+    padding: 60px;
+    background-color: #fafafa;
+    min-height: 100vh;
+    align-items: flex-start;
+}
+
+.detalle-imagen {
+    flex: 1;
+    background-color: #fdf6f0;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+.detalle-imagen img {
+    width: 100%;
+    max-width: 380px;
+    object-fit: contain;
+}
+
+.detalle-info {
+    flex: 1;
+}
+
+.detalle-info h1 {
+    font-size: 36px;
+    color: #1a5c52;
+    margin-bottom: 8px;
+}
+
+.detalle-estrellas {
+    color: #f4a896;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.detalle-precio {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 24px;
+}
+
+.detalle-descripcion {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    border-top: 1px solid #eee;
+    padding-top: 24px;
+}
+
+.btn-carrito {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 36px;
+    background-color: #1a5c52;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 12px;
+    transition: background 0.2s;
+}
+
+.btn-carrito:hover {
+    background-color: #f4a896;
+}
+
+.btn-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background-color: transparent;
+    color: #1a5c52;
+    border: 2px solid #1a5c52;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-volver:hover {
+    background-color: #1a5c52;
+    color: white;
+}

@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+nav {
+  background-color: #1a1a2e;
+  padding: 14px 24px;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+nav a.active {
+  color: white;
+  font-weight: bold;
+  background-color: #0077cc;
+}
+
+nav a:hover {
+  color: white;
+  background-color: #ffffff22;
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tarjeta a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.precio {
+  color: #555;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.detalle-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.detalle-card p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #444;
+}

@@ -1,0 +1,156 @@
+.admin-page {
+    min-height: 100vh;
+    background-color: #071901;
+    padding: 60px 20px;
+}
+
+.admin-header {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h1 {
+    font-size: 32px;
+    color: #ECFEE6;
+    margin-bottom: 4px;
+}
+
+.admin-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.btn-logout {
+    padding: 10px 24px;
+    background-color: transparent;
+    color: #f4a896;
+    border: 1.5px solid #f4a896;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-logout:hover {
+    background-color: #f4a896;
+    color: white;
+}
+
+.admin-stats {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: #ECFEE6;
+    border-radius: 16px;
+    padding: 28px;
+    border: 1px solid #ffffff10;
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-icono {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.stat-numero {
+    font-size: 42px;
+    font-weight: 700;
+    color: white;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-card:nth-child(1) .stat-numero {
+    color: #f4a896;
+}
+
+.stat-card:nth-child(2) .stat-numero {
+    color: #1a5c52;
+}
+
+.stat-card:nth-child(3) .stat-numero {
+    color: #8446cf;
+}
+
+.admin-panel {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.panel-card {
+    background-color: #ECFEE6;
+    border-radius: 16px;
+    padding: 28px;
+    border: 1px solid #ffffff10;
+}
+
+.panel-card h2 {
+    font-size: 16px;
+    color: #071901;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ffffff10;
+}
+
+.panel-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #ffffff08;
+}
+
+.panel-item:last-child {
+    border-bottom: none;
+}
+
+.panel-item span {
+    font-size: 14px;
+    color: #333;
+}
+
+.badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 50px;
+}
+
+.badge-verde {
+    background-color: #4caf80;
+    color: black;
+}
+
+.badge-rosa {
+    background-color: #f4a896;
+    color: black;
+}
+
+.badge-morado {
+    background-color: #b388ff;
+    color: black;
+}

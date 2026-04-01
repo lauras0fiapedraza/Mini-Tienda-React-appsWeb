@@ -1,0 +1,137 @@
+.hero-wrapper {
+    background-color: #1a5c52;
+    width: 100%;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    justify-items: center;
+    padding: 80px 60px;
+    min-height: 500px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-texto {
+    max-width: 480px;
+    color: white;
+}
+
+.hero-texto h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-texto p {
+    font-size: 16px;
+    color: #c8e6e0;
+    margin-bottom: 32px;
+    line-height: 1.7;
+}
+
+.hero-lista {
+    list-style: none;
+    margin-bottom: 36px;
+}
+
+.hero-lista li {
+    color: #c8e6e0;
+    font-size: 15px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hero-lista li::before {
+    content: '✓';
+    background-color: #f4a896;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.btn-hero {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: white;
+    color: #1a5c52;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-hero:hover {
+    background-color: #f4a896;
+    color: white;
+}
+
+.hero-imagen img {
+    width: 380px;
+    height: 400px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.seccion-destacados {
+    padding: 80px 60px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.seccion-destacados h2 {
+    font-size: 36px;
+    color: #1a5c52;
+    margin-bottom: 10px;
+}
+
+.seccion-destacados p {
+    color: #888;
+    margin-bottom: 48px;
+    font-size: 15px;
+}
+
+.grid-destacados {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card-destacado {
+    background: #fdf6f0;
+    border-radius: 16px;
+    padding: 32px 24px;
+    text-align: center;
+}
+
+.card-destacado span {
+    font-size: 36px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.card-destacado h3 {
+    font-size: 18px;
+    color: #1a5c52;
+    margin-bottom: 8px;
+}
+
+.card-destacado p {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 0;
+}
