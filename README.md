@@ -4,7 +4,7 @@ Aplicación web desarrollada con **React + Vite** como proyecto práctico para a
 
 ---
 
-## 📚 Descripción
+## Descripción
 
 Belle es una mini tienda de productos de belleza natural construida como ejercicio académico para la materia **Construcción de Aplicaciones Web** de la **UNIAGUSTINIANA**. El objetivo principal es aprender a navegar entre vistas sin recargar la página usando React Router.
 
@@ -19,7 +19,7 @@ Belle es una mini tienda de productos de belleza natural construida como ejercic
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 ```
 mini-tienda/
 ├── public/
@@ -53,7 +53,7 @@ mini-tienda/
 
 ---
 
-## 📦 Instalación y uso
+## Instalación y uso
 
 ### 1. Clona el repositorio o descarga el proyecto
 ```bash
@@ -82,21 +82,19 @@ http://localhost:5173
 
 ---
 
-## 🗺️ Rutas de la aplicación
+## Rutas de la aplicación
 
-| Ruta | Componente | Descripción |
-|------|-----------|-------------|
-| `/` | `Home` | Página principal con hero y destacados |
-| `/productos` | `Productos` | Catálogo de productos |
-| `/productos/:id` | `Detalle` | Detalle de un producto específico |
-| `/contacto` | `Contacto` | Formulario de contacto |
-| `/login` | `Login` | Inicio de sesión para admin |
-| `/admin` | `Admin` | Panel de administración (protegido) |
-| `*` | `NotFound` | Página 404 |
+-  `/`  `Home`  Página principal 
+- `/productos`  `Productos`  Catálogo de productos 
+- `/productos/:id`  `Detalle`  Detalle de un producto específico 
+- `/contacto`  `Contacto`  Formulario de contacto 
+- `/login`  `Login`  Inicio de sesión para admin 
+- `/admin`  `Admin`  Panel de administración (protegido) 
+- `*`  `NotFound`  Página 404 
 
 ---
 
-## 🔐 Acceso al panel de administración
+## Acceso al panel de administración
 
 La ruta `/admin` está protegida. Para acceder debes iniciar sesión en `/login` con estas credenciales:
 
@@ -107,7 +105,7 @@ Si intentas entrar a `/admin` sin estar logueado, serás redirigido automáticam
 
 ---
 
-## 👩‍💻 Autora
+## Autora
 
 Desarrollado por **Laura** como proyecto práctico del curso.  
 **UNIAGUSTINIANA** — Construcción de Aplicaciones Web — 4° Semestre
