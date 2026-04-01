@@ -12,9 +12,9 @@ Belle es una mini tienda de productos de belleza natural construida como ejercic
 
 ## 🚀 Tecnologías usadas
 
-- [React](https://react.dev/) v18
-- [Vite](https://vitejs.dev/) v5
-- [React Router DOM](https://reactrouter.com/) v6
+- React 
+- Vite v5
+- React Router DOM 
 - CSS modular por componente
 
 ---
